@@ -1,0 +1,314 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#0f172a;
+    color:#ffffff;
+    line-height:1.7;
+}
+
+/* GLOBAL */
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+section{
+    padding:90px 8%;
+}
+
+/* NAVBAR */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 8%;
+    background:#111827;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+.logo{
+    font-size:1.6rem;
+    font-weight:700;
+    color:#38bdf8;
+    letter-spacing:1px;
+}
+
+.nav-links{
+    display:flex;
+    gap:35px;
+    list-style:none;
+}
+
+.nav-links a{
+    color:#ffffff;
+    font-size:1rem;
+    font-weight:500;
+    transition:0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links .active{
+    color:#38bdf8;
+}
+
+
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:3.5rem;
+    line-height:1.2;
+    margin-bottom:25px;
+    color:#ffffff;
+}
+
+.hero-text p{
+    font-size:1.05rem;
+    color:#cbd5e1;
+    margin-bottom:35px;
+    max-width:600px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 34px;
+    background:#38bdf8;
+    color:#0f172a;
+    font-weight:600;
+    border-radius:10px;
+    transition:0.3s ease;
+}
+
+.btn:hover{
+    background:#ffffff;
+    transform:translateY(-3px);
+}
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:500px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+
+
+.skills-overview h2,
+.featured-projects h2{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:60px;
+    color:#ffffff;
+}
+
+
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1e293b;
+    padding:35px;
+    border-radius:18px;
+    text-align:center;
+    transition:0.3s ease;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    font-size:1.5rem;
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+.card p{
+    color:#cbd5e1;
+    font-size:0.95rem;
+}
+
+
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+    gap:35px;
+}
+
+.project-card{
+    background:#1e293b;
+    border-radius:18px;
+    overflow:hidden;
+    transition:0.3s ease;
+    box-shadow:0 5px 20px rgba(0,0,0,0.25);
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.project-card img{
+    height:240px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:28px;
+}
+
+.project-content h3{
+    font-size:1.4rem;
+    margin-bottom:15px;
+    color:#ffffff;
+}
+
+.project-content p{
+    color:#cbd5e1;
+    margin-bottom:20px;
+    font-size:0.95rem;
+}
+
+.project-btn{
+    color:#38bdf8;
+    font-weight:600;
+    transition:0.3s ease;
+}
+
+.project-btn:hover{
+    color:#ffffff;
+}
+
+
+
+footer{
+    background:#111827;
+    text-align:center;
+    padding:35px 20px;
+    margin-top:80px;
+}
+
+footer p{
+    margin-bottom:15px;
+    color:#cbd5e1;
+}
+
+.social-links{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+.social-links a{
+    color:#38bdf8;
+    transition:0.3s ease;
+    font-weight:500;
+}
+
+.social-links a:hover{
+    color:#ffffff;
+}
+
+
+
+@media(max-width:992px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-text p{
+        margin:auto;
+        margin-bottom:35px;
+    }
+
+    .hero-text h1{
+        font-size:2.8rem;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:20px;
+    }
+
+    .hero{
+        padding-top:50px;
+    }
+
+    .hero-text h1{
+        font-size:2.2rem;
+    }
+
+    .skills-overview h2,
+    .featured-projects h2{
+        font-size:2rem;
+    }
+
+}
+
+@media(max-width:500px){
+
+    section{
+        padding:70px 5%;
+    }
+
+    .hero-text h1{
+        font-size:1.9rem;
+    }
+
+    .btn{
+        padding:12px 28px;
+    }
+
+}
